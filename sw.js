@@ -1,4 +1,4 @@
-const CACHE = "qpolice-shell-v2";
+const CACHE = "qpolice-shell-v3";
 const ASSETS = [
   "./",
   "./index.html",
