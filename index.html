@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#081a33">
+<meta name="description" content="QPolice — treinamento para concursos policiais.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+<title>QPolice</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="shield">Q</span><div><b>QPOLICE</b><small>Treine. Evolua. Conquiste.</small></div></div>
+  <span class="offline" id="network">● Offline pronto</span>
+</header>
+<main>
+  <section class="welcome">
+    <p class="eyebrow">SUA CENTRAL DE TREINAMENTO</p>
+    <h1>Prepare-se para<br><em>vestir a farda.</em></h1>
+    <p>Questões, desempenho e revisão em um só lugar.</p>
+  </section>
+  <nav class="tabs" aria-label="Navegação">
+    <button class="tab active" data-tab="treino">Questões</button>
+    <button class="tab" data-tab="painel">Meu desempenho</button>
+    <button class="tab" data-tab="sobre">Sobre</button>
+  </nav>
+  <section id="treino" class="view active">
+    <div class="stats">
+      <article><small>Respondidas</small><strong id="total">0</strong></article>
+      <article><small>Acertos</small><strong id="hits">0%</strong></article>
+      <article><small>Sequência</small><strong id="streak">0</strong></article>
+    </div>
+    <div class="panel">
+      <h2>Monte seu treino</h2>
+      <div class="filters">
+        <label>Disciplina<select id="discipline"><option value="">Todas</option></select></label>
+        <label>Assunto<select id="topic"><option value="">Todos</option></select></label>
+        <label>Banca<select id="board"><option value="">Todas</option></select></label>
+        <label>Dificuldade<select id="level"><option value="">Todas</option><option>Fácil</option><option>Médio</option><option>Difícil</option></select></label>
+      </div>
+      <button class="primary full" id="start">Iniciar treino</button>
+    </div>
+    <div id="quiz" class="panel quiz hidden">
+      <div class="question-meta"><span id="qcount">Questão 1</span><span id="qlevel">Médio</span></div>
+      <p class="tag" id="qsubject"></p>
+      <h2 id="qtext"></h2>
+      <div id="answers" class="answers"></div>
+      <div id="feedback" class="feedback hidden"></div>
+      <button class="primary full hidden" id="next">Próxima questão</button>
+    </div>
+    <div class="panel">
+      <div class="row-between"><h2>Banco de demonstração</h2><span class="count" id="bankCount"></span></div>
+      <p class="muted">Questões ilustrativas para testar o funcionamento. O banco oficial será ampliado e revisado antes do lançamento.</p>
+    </div>
+  </section>
+  <section id="painel" class="view">
+    <div class="panel">
+      <p class="eyebrow">TREINADOR INTELIGENTE</p>
+      <h2>Seu desempenho</h2>
+      <div class="big-score" id="overall">0%</div>
+      <p class="muted">Aproveitamento geral nas questões respondidas neste aparelho.</p>
+      <div id="disciplineStats"></div>
+    </div>
+    <div class="panel">
+      <h2>Meta de aproveitamento</h2>
+      <label class="range-label">Meta: <b id="goalLabel">75%</b><input id="goal" type="range" min="50" max="100" step="5" value="75"></label>
+      <p id="coach" class="coach">Responda algumas questões para receber recomendações de estudo.</p>
+      <button class="secondary full" id="reset">Apagar meu histórico deste aparelho</button>
+    </div>
+  </section>
+  <section id="sobre" class="view">
+    <div class="panel">
+      <h2>QPolice — versão inicial</h2>
+      <p>Esta primeira versão foi preparada para funcionar no navegador Android e pode ser adicionada à tela inicial.</p>
+      <ul>
+        <li>Filtros por disciplina, assunto, banca e dificuldade.</li>
+        <li>Correção automática e explicação.</li>
+        <li>Histórico e desempenho salvos localmente.</li>
+        <li>Cache para abrir sem internet após a primeira visita online.</li>
+      </ul>
+      <p class="warning">A sincronização na nuvem, contas de usuário e um banco amplo de questões ainda serão adicionados. As questões atuais são exemplos de demonstração, não um banco oficial.</p>
+    </div>
+  </section>
+</main>
+<footer>QPOLICE <span>•</span> VERSÃO DE TESTE</footer>
+<script src="app.js"></script>
+</body>
+</html>
