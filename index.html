@@ -49,7 +49,10 @@
       <h2 id="qtext"></h2>
       <div id="answers" class="answers"></div>
       <div id="feedback" class="feedback hidden"></div>
-      <button class="primary full hidden" id="next">Próxima questão</button>
+      <div class="row-between" style="display:flex;gap:12px;margin-top:14px">
+        <button class="secondary" id="prev" style="flex:1" disabled>← Anterior</button>
+        <button class="primary" id="next" style="flex:1">Próxima questão →</button>
+      </div>
     </div>
     <div class="panel">
       <div class="row-between"><h2>Banco de questões autorais</h2><span class="count" id="bankCount"></span></div>
